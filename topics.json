@@ -1,0 +1,12 @@
+[
+ {"name": "Left frontal lobe", "colour": "#ff4d5e", "at": [0.46, 0.34, 0.62], "words": "work|meeting|project|client"},
+ {"name": "Right frontal lobe", "colour": "#ffa63d", "at": [-0.46, 0.3, 0.64], "words": "photo|video|camera|film"},
+ {"name": "Right parietal lobe", "colour": "#3d9bff", "at": [-0.52, 0.62, -0.02], "words": "wifi|router|network|server"},
+ {"name": "Left parietal lobe", "colour": "#2fd6a3", "at": [0.52, 0.62, -0.04], "words": "backup|disk|drive|storage"},
+ {"name": "Corpus callosum", "colour": "#b57bff", "at": [0, 0.3, 0.02], "words": "\\bai\\b|prompt|model|assistant"},
+ {"name": "Left temporal lobe", "colour": "#ffe14d", "at": [0.6, 0.02, 0.1], "words": "radio|antenna|electronics|solder"},
+ {"name": "Right temporal lobe", "colour": "#39e0f0", "at": [-0.6, 0.02, 0.12], "words": "travel|flight|hotel|map"},
+ {"name": "Right occipital lobe", "colour": "#7dff5a", "at": [-0.5, 0.2, -0.62], "words": "game|gaming|steam"},
+ {"name": "Left occipital lobe", "colour": "#ff7ad1", "at": [0.5, 0.2, -0.64], "words": "laptop|windows|\\bmac\\b|linux|printer"},
+ {"name": "Cerebellum", "colour": "#f5f0e6", "at": [0, -0.42, -0.62], "words": "recipe|garden|birthday|shopping|car"}
+]

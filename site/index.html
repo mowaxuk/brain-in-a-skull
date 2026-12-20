@@ -1,0 +1,9 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The brain</title><link rel="stylesheet" href="style.css"></head><body>
+<canvas id="gl" aria-label="A 3D brain. Each point of light is a memory."></canvas>
+<div id="labels"></div><div id="tip" hidden></div>
+<aside id="left"><header><h1>The brain</h1><p id="sub">Waking up…</p></header>
+<nav id="topics" aria-label="Parts of the brain"></nav><button id="bone" aria-pressed="true">Hide the skull</button><p id="how">Drag to spin, scroll to zoom.<br>Arrow keys or right-drag to move.<br>Esc to go back.</p></aside>
+<section id="panel" hidden></section>
+<footer id="time"><button id="play" aria-label="Play the timeline">▶</button><div id="track"><canvas id="hist"></canvas><input id="day" type="range" min="0" max="100" value="100" aria-label="Date"></div><output id="when"></output></footer>
+<div id="err" hidden></div><script type="module" src="brain.js"></script></body></html>
